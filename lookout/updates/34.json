@@ -1,0 +1,11 @@
+{
+  "versionCode": 34,
+  "versionName": "0.9.24",
+  "critical": false,
+  "changes": [
+    "Enjoy Lookout in full screen, without the phone's status and navigation bars getting in the way.",
+    "Slow down and steer more precisely during tricky maneuvers.",
+    "Approach destination planets more safely.",
+    "See what's new when a game update is available."
+  ]
+}
