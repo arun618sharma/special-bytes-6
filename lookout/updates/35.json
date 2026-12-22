@@ -1,0 +1,12 @@
+{
+  "versionCode": 35,
+  "versionName": "0.9.25",
+  "critical": false,
+  "changes": [
+    "Fly at 70% of the original speed for a more relaxed experience, or keep the original speed.",
+    "Enjoy synchronized background and obstacle movement in slower mode.",
+    "Turn game sound and narration on or off independently.",
+    "Change settings from the main menu or pause menu without restarting a mission.",
+    "Your preferences are saved automatically."
+  ]
+}
