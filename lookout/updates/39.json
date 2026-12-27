@@ -1,0 +1,13 @@
+{
+  "versionCode": 39,
+  "versionName": "0.9.26",
+  "critical": false,
+  "changes": [
+    "Engage enemy ships that launch from nearby planets as you approach.",
+    "Brake, wait for the safe window and fly through pulsar beams.",
+    "Face increasingly varied enemy fleets and weapons across the campaign.",
+    "Upgrade your ship’s weapon technology in the hangar.",
+    "Enjoy shorter later missions with more varied challenges.",
+    "Learn combat and pulsar timing in interactive Flight Academy lessons and mission briefings."
+  ]
+}
