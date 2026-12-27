@@ -1,0 +1,13 @@
+{
+  "versionCode": 42,
+  "versionName": "0.9.27",
+  "critical": false,
+  "changes": [
+    "Engage enemy ships that launch from nearby planets as you approach.",
+    "Face increasingly varied enemy fleets and weapons across the campaign.",
+    "Upgrade your ship’s weapon technology in the hangar.",
+    "Enjoy shorter later missions with more varied navigation and combat challenges.",
+    "Learn combat through the interactive Flight Academy and pre-mission briefings.",
+    "Collect one credit per yellow coin and five per diamond, with 150–250 credits available in each campaign mission."
+  ]
+}
