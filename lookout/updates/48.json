@@ -1,0 +1,16 @@
+{
+  "versionCode": 48,
+  "versionName": "0.9.33",
+  "critical": false,
+  "changes": [
+    "Engage enemy ships that launch from nearby planets as you approach.",
+    "Face increasingly varied enemy fleets and weapons across the campaign.",
+    "Upgrade your ship’s weapon technology in the hangar.",
+    "Enjoy shorter later missions with more varied navigation and combat challenges.",
+    "Learn combat through the interactive Flight Academy and pre-mission briefings. Encounter practice now starts immediately and lets you retry or return to your mission.",
+    "Collect one credit per yellow coin and five per diamond, with 150–250 credits available in each campaign mission.",
+    "Purchase permanent fleet technology once for every current and future spacecraft. Upgrade prices have been increased to reward longer-term progression.",
+    "Skip Flight Academy once and it stays optional. Enable one-finger braking in Settings or during the precision lesson if your screen cannot register two touches.",
+    "Earn 25 extra spendable coins for each newly earned medal. The mission completion screen shows collected coins, medal bonuses and the total reward."
+  ]
+}
